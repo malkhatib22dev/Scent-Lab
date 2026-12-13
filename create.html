@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scent Lab | Create Your Scent</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+
+            <a href="index.html" class="logo">
+                <span class="material-symbols-outlined">science</span>
+                Scent Lab
+            </a>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="collection.html">Collection</a></li>
+                    <li><a href="ingredients.html">Ingredients</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </nav>
+
+            <a href="create.html" class="btn" aria-current="page">Create Your Scent</a>
+
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <span class="subtitle">DESIGNED BY YOU</span>
+        <h1>Create Your Scent</h1>
+        <p>Design a fragrance that is uniquely yours.</p>
+    </section>
+
+    <section class="section">
+
+        <div class="form-box">
+
+            <!-- Steps Indicator -->
+            <div class="steps">
+                <span id="step1" class="current-step">1. Fragrance</span>
+                <span id="step2">2. Personalize</span>
+                <span id="step3">3. Summary</span>
+            </div>
+
+            <form id="perfumeForm" novalidate>
+
+                <!-- First Step -->
+                <div id="fragranceStep">
+
+                    <h2>Choose Your Fragrance</h2>
+
+                    <label for="fragrance">Fragrance Note</label>
+
+                    <select id="fragrance" required>
+                        <option value="">Select Fragrance</option>
+                        <option value="Oud">Oud (+$15)</option>
+                        <option value="Rose">Rose (+$10)</option>
+                        <option value="Vanilla">Vanilla (+$8)</option>
+                        <option value="Citrus">Citrus (+$5)</option>
+                    </select>
+
+                    <label for="size">Bottle Size</label>
+
+                    <select id="size" required>
+                        <option value="">Select Size</option>
+                        <option value="30">30 ml — $25</option>
+                        <option value="50">50 ml — $40</option>
+                        <option value="100">100 ml — $65</option>
+                    </select>
+
+                    <label for="intensity">Fragrance Intensity</label>
+
+                    <select id="intensity">
+                        <option value="Light">Light</option>
+                        <option value="Classic">Classic</option>
+                        <option value="Intense">Intense (+$10)</option>
+                    </select>
+
+                    <p id="fragranceError" class="error"></p>
+
+                    <button type="button" class="btn" onclick="nextStep()">
+                        Next Step
+                    </button>
+
+                </div>
+
+                <!-- Second Step -->
+                <div id="personalStep" class="hidden">
+
+                    <h2>Personalize Your Perfume</h2>
+
+                    <label for="customerName">Full Name</label>
+
+                    <input type="text" id="customerName" placeholder="Enter your full name" required>
+
+                    <label for="email">Email Address</label>
+
+                    <input type="email" id="email" placeholder="Enter your email" required>
+
+                    <label for="perfumeName">Your Perfume Name</label>
+
+                    <textarea id="perfumeName" maxlength="25" rows="2" placeholder="Name your fragrance"
+                        required></textarea>
+
+                    <p class="counter">
+                        <span id="charCount">0</span>/25 characters
+                    </p>
+
+                    <label for="packaging">Packaging</label>
+
+                    <select id="packaging">
+                        <option value="Standard">Standard Box — Free</option>
+                        <option value="Luxury">Luxury Box (+$12)</option>
+                    </select>
+
+                    <p id="personalError" class="error"></p>
+
+                    <div class="form-buttons">
+
+                        <button type="button" class="outline-btn" onclick="previousStep()">
+                            Back
+                        </button>
+
+                        <button type="submit" class="btn">
+                            Create My Perfume
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Live Price -->
+                <div class="price-box">
+                    <p>Estimated Total</p>
+                    <h2 id="totalPrice">$0</h2>
+                </div>
+
+            </form>
+
+            <!-- Order Summary -->
+            <div id="orderSummary" class="order-summary hidden">
+
+                <div class="order-header">
+                    <span class="material-symbols-outlined">science</span>
+                    <h2>SCENT LAB</h2>
+                    <p>PERSONALIZED FRAGRANCE</p>
+                </div>
+
+                <div class="order-info">
+
+                    <div>
+                        <small>PERFUME NAME</small>
+                        <h3 id="resultPerfume"></h3>
+                    </div>
+
+                    <div>
+                        <small>CUSTOMER</small>
+                        <h3 id="resultCustomer"></h3>
+                    </div>
+
+                    <div>
+                        <small>FRAGRANCE</small>
+                        <h3 id="resultFragrance"></h3>
+                    </div>
+
+                    <div>
+                        <small>BOTTLE SIZE</small>
+                        <h3 id="resultSize"></h3>
+                    </div>
+
+                    <div>
+                        <small>INTENSITY</small>
+                        <h3 id="resultIntensity"></h3>
+                    </div>
+
+                    <div>
+                        <small>PACKAGING</small>
+                        <h3 id="resultPackaging"></h3>
+                    </div>
+
+                </div>
+
+                <div class="order-total">
+                    <p>Total Price</p>
+                    <h2 id="resultPrice"></h2>
+                </div>
+
+                <p class="order-note">
+                    This is a demonstration order.
+                    No payment or actual purchase has been made.
+                </p>
+
+            </div>
+
+            <!-- Summary Buttons -->
+            <div id="summaryButtons" class="form-buttons hidden">
+
+                <button type="button" class="btn" onclick="printOrder()">
+                    Print Summary
+                </button>
+
+                <button type="button" class="outline-btn" onclick="location.reload()">
+                    Create Another
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="container">
+
+            <a href="index.html" class="logo">
+                <span class="material-symbols-outlined">science</span>
+                Scent Lab
+            </a>
+
+            <p>Create Your Signature Scent.</p>
+            <p>Educational Front-End Project.</p>
+            <p>&copy; 2026 Scent Lab.</p>
+
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

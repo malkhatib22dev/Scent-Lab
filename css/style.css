@@ -1,0 +1,831 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f7f4ef;
+    color: #292c28;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.7;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Playfair Display', serif;
+    line-height: 1.3;
+}
+
+p {
+    color: #62645e;
+}
+
+a {
+    text-decoration: none;
+    color: #292c28;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section {
+    padding: 80px 0;
+}
+
+.subtitle {
+    color: #896747;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.center {
+    text-align: center;
+    margin-top: 40px;
+}
+
+
+/* Buttons */
+
+.btn,
+.outline-btn {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.btn {
+    background-color: #34483c;
+    border: 1px solid #34483c;
+    color: #ffffff;
+}
+
+.btn:hover {
+    background-color: #26382e;
+}
+
+.outline-btn {
+    background-color: transparent;
+    border: 1px solid #896747;
+    color: #896747;
+}
+
+.outline-btn:hover {
+    background-color: #34483c;
+    color: #ffffff;
+}
+
+
+/* Header */
+
+header {
+    background-color: #f7f4ef;
+    padding: 20px 0;
+    border-bottom: 1px solid #ded8ce;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #896747;
+}
+
+.logo span {
+    font-size: 35px;
+}
+
+nav ul {
+    display: flex;
+    gap: 10px;
+}
+
+nav a {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 30px;
+    background-color: #eae3d8;
+    color: #34483c;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #d9d0c2;
+    transform: translateY(-2px);
+}
+
+nav a.active,
+nav a.active:hover {
+    background-color: #34483c;
+    color: #ffffff;
+}
+
+
+/* Hero */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+
+    background-image:
+        linear-gradient(to right, rgba(20, 25, 21, 0.92), rgba(20, 25, 21, 0.30)),
+        url('../images/hero.jpg');
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+    padding: 60px 0;
+}
+
+.hero h1 {
+    font-size: 75px;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #896747;
+}
+
+.hero p {
+    font-size: 17px;
+    max-width: 520px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+
+/* Statistics */
+
+.statistics {
+    background-color: #ffffff;
+    padding: 35px 0;
+    border-top: 1px solid #ded8ce;
+    border-bottom: 1px solid #ded8ce;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    text-align: center;
+}
+
+.stats-grid h2 {
+    color: #896747;
+    font-size: 38px;
+}
+
+.stats-grid p {
+    font-size: 13px;
+}
+
+
+/* Section Titles */
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-size: 42px;
+    margin: 12px 0;
+}
+
+
+/* Cards */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #ded8ce;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    border-color: #896747;
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-content h3 {
+    font-size: 27px;
+    margin: 10px 0;
+}
+
+.card-content p {
+    margin-bottom: 12px;
+}
+
+.price {
+    color: #896747;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.text-link {
+    color: #896747;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.text-link:hover {
+    text-decoration: underline;
+}
+
+
+/* About */
+
+.about {
+    background-color: #eae3d8;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-grid img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.about-grid h2 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.about-grid p {
+    margin-bottom: 20px;
+}
+
+
+/* Features */
+
+.feature {
+    background-color: #ffffff;
+    border: 1px solid #ded8ce;
+    border-radius: 16px;
+    padding: 30px;
+    text-align: center;
+}
+
+.feature span {
+    color: #896747;
+    font-size: 45px;
+}
+
+.feature h3 {
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+
+/* Call To Action */
+
+.cta {
+    background-color: #eae3d8;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.cta h2 {
+    font-size: 38px;
+    margin-top: 10px;
+}
+
+.cta p {
+    margin: 15px 0 25px;
+}
+
+
+/* Page Banner */
+
+.page-banner {
+    background-image:
+        linear-gradient(rgba(20, 25, 21, 0.78), rgba(20, 25, 21, 0.78)),
+        url('../images/hero.jpg');
+
+    background-size: cover;
+    background-position: center;
+    padding: 90px 20px;
+    text-align: center;
+}
+
+.page-banner h1 {
+    font-size: 55px;
+    margin: 15px 0;
+}
+
+
+/* Ingredients Page */
+
+.ingredient {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    background-color: #ffffff;
+    border: 1px solid #ded8ce;
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.ingredient img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.ingredient h2 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.ingredient-info {
+    margin-top: 20px;
+}
+
+.ingredient-info p {
+    padding: 8px 0;
+    border-bottom: 1px solid #ded8ce;
+}
+
+
+/* Create Perfume Form */
+
+.form-box {
+    width: 90%;
+    max-width: 750px;
+    margin: auto;
+    background-color: #ffffff;
+    padding: 35px;
+    border: 1px solid #ded8ce;
+    border-radius: 16px;
+}
+
+.steps {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 35px;
+}
+
+.steps span {
+    flex: 1;
+    color: #62645e;
+    text-align: center;
+    font-size: 14px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #bcb8af;
+}
+
+.steps .current-step {
+    color: #896747;
+    border-color: #896747;
+}
+
+.form-box h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.form-box label {
+    display: block;
+    margin: 18px 0 8px;
+    font-size: 14px;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea {
+    width: 100%;
+    padding: 13px;
+    background-color: #f7f4ef;
+    color: #292c28;
+    border: 1px solid #bcb8af;
+    border-radius: 10px;
+    font-size: 15px;
+    color-scheme: light;
+}
+
+.form-box input:focus,
+.form-box select:focus,
+.form-box textarea:focus {
+    outline: 1px solid #896747;
+}
+
+.form-box textarea {
+    resize: vertical;
+}
+
+.counter {
+    text-align: right;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.error {
+    color: #a52c2c;
+    font-size: 14px;
+    margin: 15px 0;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+
+/* Price Calculator */
+
+.price-box {
+    background-color: #f7f4ef;
+    border: 1px solid #896747;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.price-box h2 {
+    color: #896747;
+    font-size: 35px;
+    margin: 5px 0 0;
+}
+
+
+/* Order Summary */
+
+.order-summary {
+    background-color: #ffffff;
+    border: 2px solid #896747;
+    border-radius: 16px;
+    padding: 25px;
+}
+
+.order-header {
+    text-align: center;
+    border-bottom: 2px dashed #896747;
+    padding-bottom: 20px;
+}
+
+.order-header span {
+    color: #896747;
+    font-size: 50px;
+}
+
+.order-header h2 {
+    color: #896747;
+    margin: 10px 0;
+}
+
+.order-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    padding: 30px 0;
+}
+
+.order-info small {
+    color: #896747;
+    font-size: 12px;
+}
+
+.order-info h3 {
+    font-size: 21px;
+    margin-top: 5px;
+    overflow-wrap: anywhere;
+}
+
+.order-total {
+    border-top: 2px dashed #896747;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.order-total h2 {
+    color: #896747;
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.order-note {
+    font-size: 12px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+
+/* FAQ */
+
+.faq-container {
+    width: 90%;
+    max-width: 850px;
+    margin: auto;
+}
+
+.faq-item {
+    background-color: #ffffff;
+    border: 1px solid #ded8ce;
+    border-radius: 16px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.question {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    background-color: transparent;
+    color: #292c28;
+    border: none;
+    padding: 22px;
+    font-size: 16px;
+    text-align: left;
+}
+
+.question span {
+    color: #896747;
+}
+
+.answer {
+    display: none;
+    padding: 0 22px 22px;
+}
+
+.faq-item.open .answer {
+    display: block;
+}
+
+.faq-item.open .question {
+    color: #896747;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #f7f4ef;
+    border-top: 1px solid #ded8ce;
+    text-align: center;
+    padding: 35px 0;
+}
+
+footer .logo {
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+
+/* Hero and banner contrast */
+.hero, .page-banner { color: #ffffff; }
+.hero p, .page-banner p { color: #f0eae1; }
+.hero .subtitle, .hero h1 span, .page-banner .subtitle { color: #e4c9a7; }
+.hero .outline-btn { color: #ffffff; border-color: #ffffff; }
+.hero .outline-btn:hover { background-color: #ffffff; color: #34483c; }
+.logo { color: #34483c; }
+.steps .current-step { color: #34483c; border-color: #34483c; }
+button:focus-visible, a:focus-visible { outline: 2px solid #896747; outline-offset: 3px; }
+.form-box input, .form-box select, .form-box textarea { background-color: #ffffff; }
+.price-box { background-color: #eae3d8; border-color: #ded8ce; }
+
+/* Tablet Responsive */
+
+@media (max-width: 900px) {
+
+    header .container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-grid,
+    .ingredient {
+        gap: 25px;
+    }
+
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    header .container {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 70vh;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .section {
+        padding: 50px 0;
+    }
+
+    .cards,
+    .about-grid,
+    .ingredient,
+    .order-info {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section-title h2,
+    .about-grid h2,
+    .ingredient h2,
+    .cta h2 {
+        font-size: 30px;
+    }
+
+    .page-banner h1 {
+        font-size: 36px;
+    }
+
+    .about-grid img,
+    .ingredient img,
+    .card img {
+        height: 250px;
+    }
+
+    .ingredient,
+    .form-box {
+        padding: 20px;
+    }
+
+    .steps span {
+        font-size: 11px;
+    }
+
+    .question {
+        font-size: 14px;
+    }
+
+}
+
+
+/* Print Styles */
+
+@media print {
+
+    body {
+        background-color: white;
+        color: black;
+    }
+
+    header,
+    footer,
+    .page-banner,
+    .steps,
+    #perfumeForm,
+    #summaryButtons {
+        display: none !important;
+    }
+
+    .section {
+        padding: 0;
+    }
+
+    .form-box {
+        width: 100%;
+        max-width: none;
+        padding: 0;
+        background-color: white;
+        border: none;
+    }
+
+    .order-summary {
+        background: white;
+        color: black;
+        border: 2px solid black;
+    }
+
+    .order-summary p,
+    .order-summary small,
+    .order-summary h2,
+    .order-header span {
+        color: black;
+    }
+
+}
