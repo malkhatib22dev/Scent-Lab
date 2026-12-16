@@ -667,18 +667,59 @@ footer p {
 
 
 /* Hero and banner contrast */
-.hero, .page-banner { color: #ffffff; }
-.hero p, .page-banner p { color: #f0eae1; }
-.hero .subtitle, .hero h1 span, .page-banner .subtitle { color: #e4c9a7; }
-.hero .outline-btn { color: #ffffff; border-color: #ffffff; }
-.hero .outline-btn:hover { background-color: #ffffff; color: #34483c; }
-.logo { color: #34483c; }
-.steps .current-step { color: #34483c; border-color: #34483c; }
-button:focus-visible, a:focus-visible { outline: 2px solid #896747; outline-offset: 3px; }
-.form-box input, .form-box select, .form-box textarea { background-color: #ffffff; }
-.price-box { background-color: #eae3d8; border-color: #ded8ce; }
+.hero,
+.page-banner {
+    color: #ffffff;
+}
 
-/* Tablet Responsive */
+.hero p,
+.page-banner p {
+    color: #f0eae1;
+}
+
+.hero .subtitle,
+.hero h1 span,
+.page-banner .subtitle {
+    color: #e4c9a7;
+}
+
+.hero .outline-btn {
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+.hero .outline-btn:hover {
+    background-color: #ffffff;
+    color: #34483c;
+}
+
+.logo {
+    color: #34483c;
+}
+
+.steps .current-step {
+    color: #34483c;
+    border-color: #34483c;
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid #896747;
+    outline-offset: 3px;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea {
+    background-color: #ffffff;
+}
+
+.price-box {
+    background-color: #eae3d8;
+    border-color: #ded8ce;
+}
+
+/* Tablet*/
 
 @media (max-width: 900px) {
 
@@ -703,7 +744,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid #896747; outline-offs
 }
 
 
-/* Mobile Responsive */
+/* Mobile */
 
 @media (max-width: 600px) {
 
